@@ -24,7 +24,7 @@
     "autoprefixer": "10.6.1",
     "esbuild": "0.28.2",
     "esbuild-sass-plugin": "3.7.0",
-    "postcss": "8.5.31",
+    "postcss": "8.5.33",
     "prettier": "3.9.10",
     "sass": "1.106.1",
     "style-dictionary": "5.7.1",

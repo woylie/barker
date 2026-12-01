@@ -185,8 +185,8 @@ importers:
         specifier: 3.9.10
         version: 3.9.10
       sass:
-        specifier: 1.106.1
-        version: 1.106.1
+        specifier: 1.108.2
+        version: 1.108.2
       style-dictionary:
         specifier: 5.7.1
         version: 5.7.1
@@ -1636,8 +1636,8 @@ packages:
     engines: {node: '>=16.0.0'}
     hasBin: true
 
-  sass@1.106.1:
-    resolution: {integrity: sha512-kD+Gi66vycZcbJt+42NC4z4PXNMcCajVrJPhqoKKXy5cOBMmJQt052CxIBcRjwYXeImHYOpu/ydWWGZQIenl7A==}
+  sass@1.108.2:
+    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -2594,7 +2594,7 @@ snapshots:
     dependencies:
       esbuild: 0.28.2
       resolve: 1.22.11
-      sass: 1.106.1
+      sass: 1.108.2
       sass-embedded: 1.98.0
 
   esbuild@0.28.2:
@@ -3307,7 +3307,7 @@ snapshots:
       sass-embedded-win32-arm64: 1.98.0
       sass-embedded-win32-x64: 1.98.0
 
-  sass@1.106.1:
+  sass@1.108.2:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9

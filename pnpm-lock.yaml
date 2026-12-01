@@ -194,14 +194,14 @@ importers:
         specifier: 17.16.0
         version: 17.16.0(supports-color@10.2.2)
       stylelint-config-recess-order:
-        specifier: 7.9.0
-        version: 7.9.0(stylelint-order@8.1.1(stylelint@17.16.0(supports-color@10.2.2)))(stylelint@17.16.0(supports-color@10.2.2))
+        specifier: 7.10.1
+        version: 7.10.1(stylelint-order@8.1.1(stylelint@17.16.0(supports-color@10.2.2)))(stylelint@17.16.0(supports-color@10.2.2))
       stylelint-config-standard-scss:
         specifier: 17.0.0
         version: 17.0.0(postcss@8.5.31)(stylelint@17.16.0(supports-color@10.2.2))
       stylelint-declaration-strict-value:
-        specifier: 1.12.1
-        version: 1.12.1(stylelint@17.16.0(supports-color@10.2.2))
+        specifier: 1.13.0
+        version: 1.13.0(stylelint@17.16.0(supports-color@10.2.2))
 
 packages:
 
@@ -1733,10 +1733,10 @@ packages:
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  stylelint-config-recess-order@7.9.0:
-    resolution: {integrity: sha512-Pu3zhefjou7PYNkEtx4uLnsCSmXpiNIx8ALd20r+PGO1LApcf2Gowh2pKEaY9h8gdR8Wp6rUGqhqEIAhdyoHxg==}
+  stylelint-config-recess-order@7.10.1:
+    resolution: {integrity: sha512-8/+9lu69ju2mVjFnpK/JBYlTaBG59A6TeE/+C/PMMSF16Ai9LojUBV6aOz3o62Z4y6Ia44u8n4gzJZxy2Cq/EQ==}
     peerDependencies:
-      stylelint: ^16.18.0 || ^17.0.0
+      stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
       stylelint-order: ^7.0.0 || ^8.0.0
 
   stylelint-config-recommended-scss@17.0.0:
@@ -1771,11 +1771,11 @@ packages:
     peerDependencies:
       stylelint: ^17.0.0
 
-  stylelint-declaration-strict-value@1.12.1:
-    resolution: {integrity: sha512-KSQTXfWboeebH0tw3bZq5ZPLnkUBHvz9PtzAmIaqU7egLvjN7wU/F0tukFBVyGDKQEfDlLNGDNvhI/O1+6KipQ==}
+  stylelint-declaration-strict-value@1.13.0:
+    resolution: {integrity: sha512-d6Wv4qA1j+IcubFy1BjktfOwfXWK4HphJNTnvqKoqD25OqDRpiU/jSAcdZD2tXKg5WBfbH5qq1+bbg4iFzfKow==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      stylelint: '>=16 <=17'
+      stylelint: '>=16 <=18'
 
   stylelint-order@8.1.1:
     resolution: {integrity: sha512-LqsEB6VggJuu5v10RtkrQsBObcdwBE7GuAOlwfc/LR3VL/w8UqKX2BOLIjhyGt0Gne/njo7gRNGiJAKhfmPMNw==}
@@ -3458,7 +3458,7 @@ snapshots:
       prettier: 3.9.10
       tinycolor2: 1.6.0
 
-  stylelint-config-recess-order@7.9.0(stylelint-order@8.1.1(stylelint@17.16.0(supports-color@10.2.2)))(stylelint@17.16.0(supports-color@10.2.2)):
+  stylelint-config-recess-order@7.10.1(stylelint-order@8.1.1(stylelint@17.16.0(supports-color@10.2.2)))(stylelint@17.16.0(supports-color@10.2.2)):
     dependencies:
       stylelint: 17.16.0(supports-color@10.2.2)
       stylelint-order: 8.1.1(stylelint@17.16.0(supports-color@10.2.2))
@@ -3489,7 +3489,7 @@ snapshots:
       stylelint: 17.16.0(supports-color@10.2.2)
       stylelint-config-recommended: 18.0.0(stylelint@17.16.0(supports-color@10.2.2))
 
-  stylelint-declaration-strict-value@1.12.1(stylelint@17.16.0(supports-color@10.2.2)):
+  stylelint-declaration-strict-value@1.13.0(stylelint@17.16.0(supports-color@10.2.2)):
     dependencies:
       regexp.escape: 2.0.1
       stylelint: 17.16.0(supports-color@10.2.2)

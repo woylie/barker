@@ -20,7 +20,7 @@
     "lint:stylelint:fix": "stylelint src/css --fix"
   },
   "devDependencies": {
-    "@fullhuman/postcss-purgecss": "8.0.0",
+    "@fullhuman/postcss-purgecss": "9.1.0",
     "autoprefixer": "10.6.1",
     "esbuild": "0.28.2",
     "esbuild-sass-plugin": "3.7.0",
